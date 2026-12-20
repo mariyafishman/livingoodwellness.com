@@ -4,7 +4,7 @@
 </script>
 
 <figure class="flex flex-col items-center gap-4 text-center">
-  <div class="frame" class:small>
+  <div class={['frame', { small }]}>
     <!-- Static sizes let enhanced-img generate width descriptors for both slots. -->
     {#if small}
       <enhanced:img

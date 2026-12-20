@@ -8,6 +8,7 @@ See the [studio design guide](static/design.md) for posters, documents and web p
 
 - **[Svelte](https://svelte.dev)** (Svelte 5, runes) - frontend framework
 - **[SvelteKit](https://svelte.dev/docs/kit)** (SvelteKit 3) - full-stack framework
+- **[TypeScript](https://www.typescriptlang.org)** (TypeScript 7) - type checking, with [`@sveltejs/ts-content-mapper`](https://svelte.dev/docs/cli/sv-migrate) for `.svelte` files
 - **[Tailwind CSS](https://tailwindcss.com)** (Tailwind v4) - styling
 - **[shadcn-svelte](https://www.shadcn-svelte.com)** - UI components (built on [bits-ui](https://bits-ui.com))
 - **[@sveltejs/enhanced-img](https://svelte.dev/docs/kit/images)** - build-time image optimization (responsive `srcset`, AVIF/WebP)
