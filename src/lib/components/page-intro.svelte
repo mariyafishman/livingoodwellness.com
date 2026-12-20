@@ -19,7 +19,7 @@
   />
 {/snippet}
 
-<div class="intro" class:home>
+<div class={['intro', { home }]}>
   <div class="composition wrap">
     <div class="sprig left">{@render flowers()}</div>
     <div class="sprig right">{@render flowers()}</div>
